@@ -12,8 +12,8 @@ Antes do código, foram 6 anos entre posto de combustível e contabilidade. É d
 
 | Projeto | O problema | Destaques técnicos |
 | --- | --- | --- |
-| [CHICO](https://github.com/WellDev-php/chico) | Granjas de suínos controlam lotes, vacinas e mortes no caderno ou na planilha | Carência de medicamento que bloqueia venda e abate, indicadores de mortalidade e conversão alimentar, multi-tenant com perfis de acesso, testes e CI com MongoDB real |
-| [Ponto Certo](https://github.com/WellDev-php/ponto-certo) | Ponto eletrônico precisa seguir a Portaria 671 e a LGPD | Isolamento entre empresas com Row Level Security no PostgreSQL, OAuth2 entre sistemas, varredura de dependências no CI |
+| [CHICO](https://github.com/welligton-cabral/chico) | Granjas de suínos controlam lotes, vacinas e mortes no caderno ou na planilha | Carência de medicamento que bloqueia venda e abate, indicadores de mortalidade e conversão alimentar, multi-tenant com perfis de acesso, testes e CI com MongoDB real |
+| [Ponto Certo](https://github.com/welligton-cabral/ponto-certo) | Ponto eletrônico precisa seguir a Portaria 671 e a LGPD | Isolamento entre empresas com Row Level Security no PostgreSQL, OAuth2 entre sistemas, varredura de dependências no CI |
 
 **Como trabalho**
 - Requisitos e critérios de aceite antes do código
